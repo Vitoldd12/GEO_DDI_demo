@@ -1,0 +1,17 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: GEE Python 3.12 layer
+
+Resources:
+  GeePyLayer:
+    Type: AWS::Serverless::LayerVersion
+    Properties:
+      LayerName: gee-py
+      Description: Google Earth Engine Python dependencies for Lambda
+      ContentUri: my_layer
+      CompatibleRuntimes:
+        - python3.12
+      CompatibleArchitectures:
+        - x86_64
+    Metadata:
+      BuildMethod: makefile

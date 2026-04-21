@@ -1,0 +1,8 @@
+{
+  "companyName": "Stepan Gzhytskyi National University of Veterinary Medicine and Biotechnologies Lviv",
+  "companyWebsite": "https://en.lvet.edu.ua/",
+  "intendedUsers": "1",
+  "industryOption": "Research",
+  "otherIndustryOption": "",
+  "useCases": "We use Amazon Bedrock Anthropic models for vegetation assessment, NDVI analysis, biodiversity reporting, and geospatial analytics with Google Earth Engine integration."
+}

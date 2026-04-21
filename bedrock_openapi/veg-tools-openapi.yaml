@@ -1,0 +1,35 @@
+openapi: 3.0.0
+info:
+  title: veg-tools
+  version: '1.0'
+paths:
+  /ndvi_composite:
+    post:
+      operationId: ndviComposite
+      description: Compute Sentinel-2 NDVI median composite for AOI and period
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - aoi
+                - start
+                - end
+              properties:
+                aoi:
+                  type: object
+                  description: GeoJSON Polygon
+                start:
+                  type: string
+                  format: date
+                end:
+                  type: string
+                  format: date
+                cloud_pct:
+                  type: number
+                  default: 20
+      responses:
+        '200':
+          description: OK

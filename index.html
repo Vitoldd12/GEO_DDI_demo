@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MOSAIK Earth — Urban Biodiversity &amp; Heat Stress Intelligence</title>
+  <meta name="description" content="Pixel-level urban biodiversity assessment and heat-stress intelligence at 10 m resolution. TNFD-ready reports in 48 hours. Kraków pilot validated.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav>
+  <div class="logo">MOSAIK<em>·earth</em></div>
+  <ul class="nav-links">
+    <li><a href="#features"   data-i18n="nav.solutions">Solutions</a></li>
+    <li><a href="#pipeline"   data-i18n="nav.methodology">Methodology</a></li>
+    <li><a href="#evidence"   data-i18n="nav.cases">Case Studies</a></li>
+    <li><a href="#pricing"    data-i18n="nav.pricing">Pricing</a></li>
+    <li><a href="#annex1"     data-i18n="nav.annex1">Architecture</a></li>
+    <li><a href="#annex2"     data-i18n="nav.annex2">Compliance</a></li>
+    <li><a href="#demo"       data-i18n="nav.demo">Demo</a></li>
+    <li><a href="#contact"    data-i18n="nav.contact">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.9rem;">
+    <div class="lang-switcher">
+      <button class="lang-btn active" data-lang="en">EN</button>
+      <span class="lang-sep">|</span>
+      <button class="lang-btn" data-lang="pl">PL</button>
+    </div>
+    <a href="#contact" class="nav-cta" data-i18n="nav.cta">Book a Call →</a>
+  </div>
+</nav>
+
+<!-- ── HERO ── -->
+<section id="hero">
+  <div class="container hero-inner">
+    <div class="badge" data-i18n="hero.badge">Urban Biodiversity Intelligence</div>
+    <h1 data-i18n-html="hero.h1">
+      Pixel-Level<br><span>Biodiversity &amp; Heat Stress</span><br>Intelligence
+    </h1>
+    <p class="hero-sub" data-i18n="hero.sub">
+      Multi-sensor satellite analytics at 10 m resolution. TNFD-ready reports in 48 hours.
+      The only platform combining urban BDI with heat stress — academically validated.
+    </p>
+    <div class="hero-trust">
+      <span class="trust-chip" data-i18n="hero.trust1">Sentinel-1/2 · MODIS · ERA5-Land</span>
+      <span class="trust-chip" data-i18n="hero.trust2">TNFD-aligned · CSRD · ESRS E4</span>
+      <span class="trust-chip" data-i18n="hero.trust3">UR Kraków · AGH · ESA Copernicus</span>
+    </div>
+    <div class="hero-btns">
+      <a href="#demo" class="btn-primary">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+        </svg>
+        <span data-i18n="hero.btn.primary">Try the Live Demo</span>
+      </a>
+      <a href="#case-study" class="btn-secondary">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/>
+        </svg>
+        <span data-i18n="hero.btn.secondary">See Kraków Results</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ── STATS COUNTER ── -->
+<section id="stats">
+  <div class="container">
+    <div class="stats-inner">
+      <div class="stat-item">
+        <span class="stat-num" data-count="9" data-suffix=".0 km²" id="stat1">9.0 km²</span>
+        <div class="stat-label" data-i18n="stat1.label">Pilot area analyzed</div>
+        <div class="stat-sub" data-i18n="stat1.sub">Kraków urban campus</div>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num" data-count="139795" data-suffix="" id="stat2">139,795</span>
+        <div class="stat-label" data-i18n="stat2.label">Pixels processed</div>
+        <div class="stat-sub" data-i18n="stat2.sub">10 m × 10 m resolution</div>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num" data-count="6" data-suffix="" id="stat3">6</span>
+        <div class="stat-label" data-i18n="stat3.label">Sensor streams integrated</div>
+        <div class="stat-sub" data-i18n="stat3.sub">Sentinel · MODIS · ERA5 · SRTM</div>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num" data-count="48" data-suffix="h" id="stat4">48h</span>
+        <div class="stat-label" data-i18n="stat4.label">End-to-end delivery</div>
+        <div class="stat-sub" data-i18n="stat4.sub">Request → TNFD-ready report</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── WHY NOW ── -->
+<section id="why-now">
+  <div class="container">
+    <p class="section-label" data-i18n="why.label">Market Context</p>
+    <h2 data-i18n-html="why.h2">Europe Is Being Forced<br>to Measure What It Never Measured</h2>
+    <p class="section-desc" data-i18n="why.desc">
+      Regulatory mandates are converging. The biodiversity data market is growing 120% annually.
+      Companies that measure now build a structural competitive advantage.
+    </p>
+    <div class="why-cards">
+      <div class="why-card">
+        <div class="why-num c-green" data-i18n="why1.num">1,200+</div>
+        <h4 data-i18n="why1.title">Companies adopted TNFD reporting</h4>
+        <p data-i18n="why1.body">By early 2026, over 1,200 organisations globally aligned with TNFD recommendations — moving from voluntary to regulatory mandate ahead of COP17.</p>
+        <div class="why-src" data-i18n="why1.src">source: TNFD Global · tnfd.global</div>
+      </div>
+      <div class="why-card">
+        <div class="why-num c-amber" data-i18n="why2.num">$69B</div>
+        <h4 data-i18n="why2.title">Projected biodiversity market by 2030</h4>
+        <p data-i18n="why2.body">The global biodiversity market exceeded $2B in cumulative transactions in 2025, growing ~120% annually since 2023. Biodiversity data providers are the fastest-growing segment.</p>
+        <div class="why-src" data-i18n="why2.src">source: Sustainability Atlas · Biodiversity Credit Alliance</div>
+      </div>
+      <div class="why-card">
+        <div class="why-num c-teal" data-i18n="why3.num">20%</div>
+        <h4 data-i18n="why3.title">EU ecosystems must be restored by 2030</h4>
+        <p data-i18n="why3.body">The EU Nature Restoration Law mandates 20% of degraded land and marine ecosystems restored by 2030. Cities are on the measurement frontline — with no adequate urban tools until now.</p>
+        <div class="why-src" data-i18n="why3.src">source: EU Nature Restoration Law · European Commission</div>
+      </div>
+    </div>
+    <div class="deadline-strip">
+      <span class="deadline-label" data-i18n="deadline.label">REGULATORY DEADLINES ›</span>
+      <div class="deadline-item">
+        <span class="deadline-dot active"></span>
+        <span><span class="deadline-date">2025</span> — CSRD reports (large companies, FY2024)</span>
+      </div>
+      <div class="deadline-item">
+        <span class="deadline-dot soon"></span>
+        <span><span class="deadline-date">Oct 2026</span> — TNFD COP17 technical finalization</span>
+      </div>
+      <div class="deadline-item">
+        <span class="deadline-dot soon"></span>
+        <span><span class="deadline-date">2026</span> — CSRD reports (mid-size companies, FY2025)</span>
+      </div>
+      <div class="deadline-item">
+        <span class="deadline-dot future"></span>
+        <span><span class="deadline-date">2030</span> — EU 20% restoration target</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── HOW IT WORKS ── -->
+<section id="pipeline">
+  <div class="container">
+    <p class="section-label" data-i18n="pipeline.label">Our Process</p>
+    <h2 data-i18n-html="pipeline.h2">From Raw Satellite Data<br>to TNFD-Ready Report</h2>
+    <div class="pipeline-steps">
+      <div class="pipe-step">
+        <div class="pipe-icon">📡</div>
+        <h4 data-i18n="pipe1.title">Ingest</h4>
+        <p data-i18n="pipe1.body">Sentinel-1 SAR + Sentinel-2 optical + MODIS phenology + ERA5-Land thermal — all via Google Earth Engine. Zero raw data cost.</p>
+        <span class="pipe-micro" data-i18n="pipe1.micro">6 streams · free open data</span>
+      </div>
+      <div class="pipe-step">
+        <div class="pipe-icon">🧮</div>
+        <h4 data-i18n="pipe2.title">Compute</h4>
+        <p data-i18n="pipe2.body">BDI formula with 6 weighted components: NDVI (0.25) · Spectral CV (0.20) · Thermal Comfort (0.15) · Texture (0.15) · Geometry (0.15) · SAR (0.10).</p>
+        <span class="pipe-micro" data-i18n="pipe2.micro">10 m resolution · 139,795 px</span>
+      </div>
+      <div class="pipe-step">
+        <div class="pipe-icon">✅</div>
+        <h4 data-i18n="pipe3.title">Verify</h4>
+        <p data-i18n="pipe3.body">Human-in-the-Loop expert validation via multi-agent AWS architecture with Claude Sonnet. Academic sign-off on every report — critical for regulatory acceptance.</p>
+        <span class="pipe-micro" data-i18n="pipe3.micro">TNFD-compliant · CSRD-aligned</span>
+      </div>
+      <div class="pipe-step">
+        <div class="pipe-icon">📋</div>
+        <h4 data-i18n="pipe4.title">Deliver</h4>
+        <p data-i18n="pipe4.body">Interactive BDI dashboard + TNFD-ready PDF report + heat stress overlay. Export in GeoTIFF, JSON, PDF. Ask our AI agent any follow-up question.</p>
+        <span class="pipe-micro" data-i18n="pipe4.micro">48h end-to-end</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CAPABILITIES ── -->
+<section id="features">
+  <div class="container">
+    <p class="section-label" data-i18n="features.label">Solutions</p>
+    <h2 data-i18n-html="features.h2">Four Business Models,<br>One Validated Platform</h2>
+    <p class="section-desc" data-i18n="features.desc">
+      From heat-stress consulting to TNFD compliance and SaaS dashboards — built on the same
+      reproducible BDI pipeline with zero raw data cost.
+    </p>
+    <div class="cards">
+      <div class="card">
+        <div class="card-icon">🌡️</div>
+        <h3 data-i18n="card1.title">Heat Stress & Urban Heat Island Audit</h3>
+        <p data-i18n="card1.desc">LST + UHI + heat-wave analysis at 10 m resolution for municipalities, logistics operators and retail ESG teams. Where in your real estate portfolio is critical thermal exposure?</p>
+        <span class="card-tag tag-green" data-i18n="card1.tag">From €8,000 · Solo-deliverable</span>
+      </div>
+      <div class="card">
+        <div class="card-icon">📊</div>
+        <h3 data-i18n="card2.title">TNFD / CSRD Compliance Reporting</h3>
+        <p data-i18n="card2.desc">Ready-to-submit LEAP reports (Locate · Evaluate · Assess · Prepare) for banks, insurers and real estate funds. Aligned with ESRS E4 and TNFD v1.0. The hottest regulatory market in EU.</p>
+        <span class="card-tag tag-amber" data-i18n="card2.tag">€12–50K per report · CSRD 2025–2027</span>
+      </div>
+      <div class="card">
+        <div class="card-icon">🗺️</div>
+        <h3 data-i18n="card3.title">Urban Biodiversity SaaS Dashboard</h3>
+        <p data-i18n="card3.desc">Subscription access to live BDI maps, change detection and what-if scenarios. Built for municipal planners, landscape architects and developers.</p>
+        <span class="card-tag tag-teal" data-i18n="card3.tag">From €490/month · Coming Q3 2026</span>
+      </div>
+      <div class="card">
+        <div class="card-icon">🌿</div>
+        <h3 data-i18n="card4.title">Smart Green Infrastructure Planning</h3>
+        <p data-i18n="card4.desc">What-if digital twin: "Plant 50 trees here — how does BDI and LST change?" Interactive simulator for urban planners and architects. Aligned with Horizon Europe Mission Climate-Neutral Cities.</p>
+        <span class="card-tag tag-teal" data-i18n="card4.tag">Grant-eligible · Horizon Europe</span>
+      </div>
+      <div class="card">
+        <div class="card-icon">🔬</div>
+        <h3 data-i18n="card5.title">BDI Formula: Reproducible Methodology</h3>
+        <p data-i18n="card5.desc">Documented BDI formula with 6 weighted components, run on free Sentinel/MODIS/ERA5 data via Google Earth Engine. Zero raw data costs. Published methodology available for licensing.</p>
+        <span class="card-tag tag-green" data-i18n="card5.tag">Licensable · Academic-validated</span>
+      </div>
+      <div class="card">
+        <div class="card-icon">⚡</div>
+        <h3 data-i18n="card6.title">Biodiversity Data API</h3>
+        <p data-i18n="card6.desc">Pass coordinates, receive BDI metrics as JSON. Pay-per-call model for ESG platform developers, PropTech and GIS vendors who need urban biodiversity data programmatically.</p>
+        <span class="card-tag tag-teal" data-i18n="card6.tag">Pay-per-call · REST API · Roadmap 2026</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CASE STUDY ── -->
+<section id="case-study">
+  <div class="container">
+    <div class="case-inner">
+      <!-- Fig. 19 BDI Map -->
+      <div class="case-map-stack">
+        <div class="case-map" id="caseMapWrap">
+          <img src="images/bdi-map.png" alt="Biodiversity Index (BDI) map — Kraków 3×3 km, 2024" class="case-map-img">
+        </div>
+        <p class="case-map-caption" data-i18n="case.figcaption">Fig. 19 — Biodiversity Index (BDI), Kraków study area 3×3 km, 10 m resolution, 2024. Color ramp: indigo (sealed, BDI &lt;0.30) → cyan (urban park, 0.30–0.45) → light green (ecotone, 0.45–0.60) → dark green (forest core, 0.60–0.75). No pixels detected above BDI 0.80.</p>
+      </div>
+      <!-- Findings -->
+      <div class="case-findings">
+        <span class="case-chip" data-i18n="case.badge">Kraków Pilot · UR Kraków / AGH · 2024</span>
+        <p class="section-label" data-i18n="case.label">Case Study</p>
+        <h2 data-i18n-html="case.h2">What 9.1 Hectares Tell Us<br>About Urban Biodiversity Collapse</h2>
+        <p class="section-desc" style="margin-bottom:0;" data-i18n="case.sub">
+          The pilot analyzed 9.0 km² of Kraków urban campus across 2020–2024 using 6 satellite sensor streams.
+          Results documented in peer-reviewed methodology and available as a downloadable case study.
+        </p>
+        <ul class="findings">
+          <li class="finding">
+            <span class="finding-num fn-red" data-i18n="finding1.num">35.1%</span>
+            <div class="finding-text">
+              <h5 data-i18n="finding1.title">Biodiversity desert (BDI &lt; 0.45)</h5>
+              <p data-i18n="finding1.body">More than a third of the campus shows critically low BDI — sealed surfaces, sparse vegetation, degraded green corridors.</p>
+            </div>
+          </li>
+          <li class="finding">
+            <span class="finding-num fn-green" data-i18n="finding2.num">8.8%</span>
+            <div class="finding-text">
+              <h5 data-i18n="finding2.title">High-value BDI zones (&gt;0.65) — only 9.1 ha</h5>
+              <p data-i18n="finding2.body">The entire urban ecosystem depends on a tiny 9.1 ha of high-BDI patches. Loss of any single patch triggers cascade fragmentation.</p>
+            </div>
+          </li>
+          <li class="finding">
+            <span class="finding-num fn-amber" data-i18n="finding3.num">+3.59°C</span>
+            <div class="finding-text">
+              <h5 data-i18n="finding3.title">Spring temperature anomaly (MODIS LST)</h5>
+              <p data-i18n="finding3.body">A +3.59°C spring surface temperature anomaly — directly correlated with low-BDI zones (r = −0.78).</p>
+            </div>
+          </li>
+          <li class="finding">
+            <span class="finding-num fn-teal" data-i18n="finding4.num">0.80</span>
+            <div class="finding-text">
+              <h5 data-i18n="finding4.title">Urban stress cap — no pixels exceed BDI 0.80</h5>
+              <p data-i18n="finding4.body">Despite adjacent forest areas, cumulative urban thermal load and fragmentation systematically suppress biodiversity potential below the maximum achievable for this climate zone.</p>
+            </div>
+          </li>
+        </ul>
+        <div class="case-cta">
+          <a href="#contact" class="btn-primary">
+            <span data-i18n="case.cta1">Request a pilot for your city →</span>
+          </a>
+          <a href="#contact" class="btn-secondary">
+            <span data-i18n="case.cta2">Download case study PDF</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Proposals from Chapter XIII -->
+    <div class="case-proposals">
+      <div class="case-proposals-header">
+        <h3 data-i18n="proposals.h3">Chapter XIII — Management Proposals</h3>
+        <p data-i18n="proposals.sub">Four priority interventions derived from the BDI analysis, ranked by irreversibility of the underlying loss.</p>
+      </div>
+      <div class="proposals-grid">
+        <div class="proposal-card">
+          <span class="proposal-num" data-i18n="prop1.num">PRIORITY 01 · PROTECTION</span>
+          <h4 data-i18n="prop1.h4">Absolute protection of the forest core</h4>
+          <p data-i18n="prop1.body">The &lt;10 ha high-BDI zone (&gt;0.65) requires absolute protection. Any reduction constitutes irreversible loss — no compensation is possible elsewhere in the urban matrix.</p>
+          <span class="proposal-tag" data-i18n="prop1.tag">Non-negotiable · 9.1 ha at risk</span>
+        </div>
+        <div class="proposal-card">
+          <span class="proposal-num" data-i18n="prop2.num">PRIORITY 02 · BUFFER</span>
+          <h4 data-i18n="prop2.h4">Ecotone zone management (BDI 0.50–0.55)</h4>
+          <p data-i18n="prop2.body">The transition zone between urban park and forest core is the most vulnerable component. Enhanced management prevents downward migration into the low-BDI class.</p>
+          <span class="proposal-tag" data-i18n="prop2.tag">Ecotone buffer · High urgency</span>
+        </div>
+        <div class="proposal-card">
+          <span class="proposal-num" data-i18n="prop3.num">PRIORITY 03 · RETROFITTING</span>
+          <h4 data-i18n="prop3.h4">Green infrastructure in the 35% low-BDI area</h4>
+          <p data-i18n="prop3.body">Green roofs, vertical gardens, urban orchards, and permeable surfaces in the sealed urban fabric can raise BDI above 0.45 and restore connectivity between fragments.</p>
+          <span class="proposal-tag" data-i18n="prop3.tag">Urban retrofit · Horizon Europe eligible</span>
+        </div>
+        <div class="proposal-card">
+          <span class="proposal-num" data-i18n="prop4.num">PRIORITY 04 · ML OPTIMISATION</span>
+          <h4 data-i18n="prop4.h4">Stepping-stone site selection via ML</h4>
+          <p data-i18n="prop4.body">Random forest classifiers applied to the BDI+MESH connectivity index identify the exact pixels where targeted planting maximises landscape-scale biodiversity gain per euro invested.</p>
+          <span class="proposal-tag" data-i18n="prop4.tag">AI-assisted · MESH index</span>
+        </div>
+      </div>
+
+      <!-- Conclusion -->
+      <div class="case-conclusion">
+        <p data-i18n="case.conclusion">"The BDI framework successfully integrated optical, thermal, radar and phenological data into a single mechanistically justified assessment tool. The pronounced bimodality revealed genuine ecological discontinuity in the urban landscape — distinguishing generalist-supporting urban matrices from specialist-supporting forest cores. The absence of BDI values above 0.80 quantified, for the first time, the cumulative suppression of biodiversity potential by urban stressors."</p>
+        <cite data-i18n="case.concl.cite">— Chapter XIII Conclusion · BDI Integrated Assessment · UR Kraków / AGH · 2024</cite>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── EVIDENCE ── -->
+<section id="evidence">
+  <div class="container">
+    <p class="section-label" data-i18n="ev.label">Data Evidence</p>
+    <h2 data-i18n-html="ev.h2">Pixel-Level Findings from<br>the Kraków Research Pilot</h2>
+    <p class="section-desc" data-i18n="ev.desc">
+      Every metric is reproducible — derived from open Sentinel and MODIS archives,
+      documented chapter by chapter in the peer-reviewed methodology.
+    </p>
+
+    <!-- Row 1: BDI Distribution — vis left, text right -->
+    <div class="ev-row">
+      <div class="ev-vis">
+        <svg width="100%" viewBox="0 0 480 280" xmlns="http://www.w3.org/2000/svg">
+          <rect width="480" height="280" fill="#20243a"/>
+          <defs>
+            <linearGradient id="bdiGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#ef4444"/>
+              <stop offset="45%" stop-color="#f97316"/>
+              <stop offset="65%" stop-color="#fbbf24"/>
+              <stop offset="100%" stop-color="#34d399"/>
+            </linearGradient>
+          </defs>
+          <text x="24" y="18" font-family="'Courier New',monospace" font-size="9" fill="#34d399" letter-spacing="1.2">BDI DISTRIBUTION · 139,795 PIXELS · KRAKÓW 2024</text>
+          <rect x="24" y="25" width="432" height="7" rx="3.5" fill="url(#bdiGrad)"/>
+          <text x="24"  y="43" font-size="8" fill="#8a96b8" font-family="'Courier New',monospace">0.0</text>
+          <text x="215" y="43" font-size="8" fill="#8a96b8" font-family="'Courier New',monospace">0.50</text>
+          <text x="446" y="43" font-size="8" fill="#8a96b8" font-family="'Courier New',monospace">1.0</text>
+          <!-- threshold 0.45 at x=218, 0.65 at x=305 -->
+          <line x1="218" y1="25" x2="218" y2="228" stroke="#f97316" stroke-width="1" stroke-dasharray="3,3" opacity="0.7"/>
+          <text x="220" y="55" font-size="8" fill="#f97316" font-family="'Courier New',monospace">0.45</text>
+          <line x1="305" y1="25" x2="305" y2="228" stroke="#34d399" stroke-width="1" stroke-dasharray="3,3" opacity="0.7"/>
+          <text x="307" y="55" font-size="8" fill="#34d399" font-family="'Courier New',monospace">0.65</text>
+          <!-- histogram bars: 15 bins, x=24 step=29 width=26, baseline y=228 -->
+          <rect x="24"  y="213" width="26" height="15"  fill="#f96464" opacity="0.88" rx="2"/>
+          <rect x="53"  y="200" width="26" height="28"  fill="#f96464" opacity="0.88" rx="2"/>
+          <rect x="82"  y="180" width="26" height="48"  fill="#f96464" opacity="0.88" rx="2"/>
+          <rect x="111" y="156" width="26" height="72"  fill="#f96464" opacity="0.88" rx="2"/>
+          <rect x="140" y="130" width="26" height="98"  fill="#f96464" opacity="0.88" rx="2"/>
+          <rect x="169" y="108" width="26" height="120" fill="#f96464" opacity="0.95" rx="2"/>
+          <rect x="198" y="132" width="26" height="96"  fill="#f97316" opacity="0.88" rx="2"/>
+          <rect x="227" y="146" width="26" height="82"  fill="#f97316" opacity="0.88" rx="2"/>
+          <rect x="256" y="124" width="26" height="104" fill="#f97316" opacity="0.88" rx="2"/>
+          <rect x="285" y="100" width="26" height="128" fill="#f97316" opacity="0.95" rx="2"/>
+          <rect x="314" y="150" width="26" height="78"  fill="#34d399" opacity="0.85" rx="2"/>
+          <rect x="343" y="186" width="26" height="42"  fill="#34d399" opacity="0.80" rx="2"/>
+          <rect x="372" y="206" width="26" height="22"  fill="#34d399" opacity="0.75" rx="2"/>
+          <rect x="401" y="218" width="26" height="10"  fill="#34d399" opacity="0.70" rx="2"/>
+          <rect x="430" y="223" width="26" height="5"   fill="#34d399" opacity="0.65" rx="2"/>
+          <!-- mean line at 0.42 → x=205 -->
+          <line x1="205" y1="98" x2="205" y2="228" stroke="#edf1fa" stroke-width="1" stroke-dasharray="4,3" opacity="0.45"/>
+          <text x="207" y="96" font-size="8" fill="#edf1fa" font-family="'Courier New',monospace" opacity="0.65">mean 0.42</text>
+          <!-- zone labels -->
+          <text x="110" y="244" text-anchor="middle" font-size="9" fill="#f96464" font-family="'Courier New',monospace">LOW BDI · 35.1%</text>
+          <text x="255" y="244" text-anchor="middle" font-size="9" fill="#f97316" font-family="'Courier New',monospace">MID · 56.1%</text>
+          <text x="390" y="244" text-anchor="middle" font-size="9" fill="#34d399" font-family="'Courier New',monospace">HIGH · 8.8%</text>
+          <text x="24" y="268" font-size="7.5" fill="#424e6e" font-family="'Courier New',monospace">Formula: NDVI×0.25 + CV×0.20 + LST_inv×0.15 + Texture×0.15 + Geometry×0.15 + SAR×0.10</text>
+        </svg>
+      </div>
+      <div class="ev-body">
+        <span class="ev-chip" data-i18n="ev1.chip">Chapter XIII · BDI Calculation 2024</span>
+        <h3 data-i18n="ev1.h3">Bimodal Distribution Reveals Two Ecosystems in Collision</h3>
+        <p data-i18n="ev1.body">The BDI formula applied across 139,795 pixels produces a characteristic bimodal curve. One peak at BDI 0.438 marks the urban park fringe — stressed and fragmented. A second peak at 0.695 marks the forest core — the last intact refuge. No pixels cross the 0.80 threshold, indicating that cumulative urban stress caps ecological recovery across the entire campus. The gap between the two peaks is where urban biodiversity is being silently lost.</p>
+        <div class="ev-stats">
+          <div class="ev-stat">
+            <span class="ev-val" style="color:#f96464">35.1%</span>
+            <span class="ev-lbl" data-i18n="ev1.s1">Low BDI · &lt;0.45</span>
+          </div>
+          <div class="ev-stat">
+            <span class="ev-val" style="color:var(--text)">0.42</span>
+            <span class="ev-lbl" data-i18n="ev1.s2">Mean BDI · below EU 0.50</span>
+          </div>
+          <div class="ev-stat">
+            <span class="ev-val" style="color:var(--accent-glow)">9.1 ha</span>
+            <span class="ev-lbl" data-i18n="ev1.s3">High-value zone · &gt;0.65</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Row 2: Change Detection — text left, vis right -->
+    <div class="ev-row ev-row-rev">
+      <div class="ev-vis">
+        <img src="images/change-detection.png" alt="Change Detection ΔNDVI 2020–2024 · Sentinel-2 · Kraków" class="ev-img">
+      </div>
+      <div class="ev-body">
+        <span class="ev-chip" data-i18n="ev2.chip">Chapter XII · Change Detection 2020–2024</span>
+        <h3 data-i18n="ev2.h3">7.2 Hectares Sealed in Four Years — Detected at 10 m</h3>
+        <p data-i18n="ev2.body">Sentinel-2 NDVI delta analysis across the 4-year window shows a campus losing ground at 1.8 ha/year. 26.3% of pixels show measurable degradation (ΔNDVI &lt; −0.12). New sealed surfaces — identified via SAR backscatter shift combined with NDVI collapse — account for 7.2 ha of permanent land-use conversion. Meanwhile, 11.4 ha of previously stressed zones showed vegetation recovery, demonstrating that reversal is possible where pressure is removed.</p>
+        <div class="ev-stats">
+          <div class="ev-stat">
+            <span class="ev-val" style="color:#f96464">7.2 ha</span>
+            <span class="ev-lbl" data-i18n="ev2.s1">New sealed surface</span>
+          </div>
+          <div class="ev-stat">
+            <span class="ev-val" style="color:var(--accent-glow)">11.4 ha</span>
+            <span class="ev-lbl" data-i18n="ev2.s2">Vegetation recovery</span>
+          </div>
+          <div class="ev-stat">
+            <span class="ev-val" style="color:var(--accent-warm)">26.3%</span>
+            <span class="ev-lbl" data-i18n="ev2.s3">Degraded pixels</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pull quote -->
+    <blockquote class="ev-quote">
+      <p data-i18n="ev.quote">"Cities are losing their last biodiversity refuges to sealed surfaces faster than anyone can measure with conventional tools. Our analysis shows 26.3% of the Kraków campus degraded in just four years — with no prior pixel-level evidence available."</p>
+      <cite data-i18n="ev.cite">— MOSAIK Earth · Kraków Urban Campus Research Pilot · 2024</cite>
+    </blockquote>
+
+    <!-- Row 3: Thermal Analysis — vis left, text right -->
+    <div class="ev-row">
+      <div class="ev-vis">
+        <svg width="100%" viewBox="0 0 480 280" xmlns="http://www.w3.org/2000/svg">
+          <rect width="480" height="280" fill="#20243a"/>
+          <defs>
+            <linearGradient id="thermalGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%"   stop-color="#38bdf8"/>
+              <stop offset="30%"  stop-color="#34d399"/>
+              <stop offset="55%"  stop-color="#fbbf24"/>
+              <stop offset="75%"  stop-color="#f97316"/>
+              <stop offset="100%" stop-color="#ef4444"/>
+            </linearGradient>
+          </defs>
+          <text x="24" y="18" font-family="'Courier New',monospace" font-size="9" fill="#f97316" letter-spacing="1.2">SURFACE TEMPERATURE ANOMALY · ERA5-LAND + MODIS LST</text>
+          <!-- Temp scale strip -->
+          <rect x="24" y="25" width="432" height="7" rx="3.5" fill="url(#thermalGrad)"/>
+          <text x="24"  y="43" font-size="8" fill="#8a96b8" font-family="'Courier New',monospace">22.4°C</text>
+          <text x="196" y="43" font-size="8" fill="#8a96b8" font-family="'Courier New',monospace">37°C</text>
+          <text x="435" y="43" font-size="8" fill="#8a96b8" font-family="'Courier New',monospace">52.8°C</text>
+          <!-- Annual anomaly bar chart (5 years 2020-2024) -->
+          <!-- chart area: x=24 to x=456, y=58 to y=190 -->
+          <!-- y-axis labels -->
+          <text x="18" y="192" font-size="8" fill="#8a96b8" font-family="'Courier New',monospace" text-anchor="end">0°</text>
+          <text x="18" y="158" font-size="8" fill="#8a96b8" font-family="'Courier New',monospace" text-anchor="end">+1°</text>
+          <text x="18" y="125" font-size="8" fill="#8a96b8" font-family="'Courier New',monospace" text-anchor="end">+2°</text>
+          <text x="18" y="92"  font-size="8" fill="#8a96b8" font-family="'Courier New',monospace" text-anchor="end">+3°</text>
+          <text x="18" y="59"  font-size="8" fill="#8a96b8" font-family="'Courier New',monospace" text-anchor="end">+4°</text>
+          <!-- grid lines -->
+          <line x1="24" y1="191" x2="456" y2="191" stroke="#333a56" stroke-width="0.5"/>
+          <line x1="24" y1="157" x2="456" y2="157" stroke="#333a56" stroke-width="0.5"/>
+          <line x1="24" y1="124" x2="456" y2="124" stroke="#333a56" stroke-width="0.5"/>
+          <line x1="24" y1="91"  x2="456" y2="91"  stroke="#333a56" stroke-width="0.5"/>
+          <line x1="24" y1="58"  x2="456" y2="58"  stroke="#333a56" stroke-width="0.5"/>
+          <!-- bars: baseline y=191, scale 33px/°C -->
+          <!-- 2020: +0.4°C → h=13 -->
+          <rect x="52"  y="178" width="54" height="13"  fill="rgba(56,189,248,0.75)" rx="3"/>
+          <text x="79"  y="206" font-size="9" fill="#8a96b8" font-family="'Courier New',monospace" text-anchor="middle">2020</text>
+          <!-- 2021: +0.8°C → h=26 -->
+          <rect x="138" y="165" width="54" height="26"  fill="rgba(52,211,153,0.75)" rx="3"/>
+          <text x="165" y="206" font-size="9" fill="#8a96b8" font-family="'Courier New',monospace" text-anchor="middle">2021</text>
+          <!-- 2022: +2.1°C → h=69 -->
+          <rect x="224" y="122" width="54" height="69"  fill="rgba(251,191,36,0.80)" rx="3"/>
+          <text x="251" y="206" font-size="9" fill="#8a96b8" font-family="'Courier New',monospace" text-anchor="middle">2022</text>
+          <!-- 2023: +1.2°C → h=40 -->
+          <rect x="310" y="151" width="54" height="40"  fill="rgba(249,115,22,0.75)" rx="3"/>
+          <text x="337" y="206" font-size="9" fill="#8a96b8" font-family="'Courier New',monospace" text-anchor="middle">2023</text>
+          <!-- 2024: +3.59°C → h=119 → highlight -->
+          <rect x="396" y="72"  width="54" height="119" fill="rgba(239,68,68,0.88)"  rx="3"/>
+          <text x="423" y="206" font-size="9" fill="#f96464" font-family="'Courier New',monospace" text-anchor="middle" font-weight="bold">2024</text>
+          <!-- anomaly annotation -->
+          <line x1="423" y1="70" x2="423" y2="58" stroke="#f96464" stroke-width="1" stroke-dasharray="2,2"/>
+          <text x="424" y="56" font-size="9" fill="#f96464" font-family="'Courier New',monospace" font-weight="bold">+3.59°C</text>
+          <!-- heat wave days secondary line -->
+          <polyline points="79,182 165,178 251,162 337,171 423,152" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4,2" opacity="0.7"/>
+          <circle cx="79"  cy="182" r="3" fill="#38bdf8" opacity="0.8"/>
+          <circle cx="165" cy="178" r="3" fill="#38bdf8" opacity="0.8"/>
+          <circle cx="251" cy="162" r="3" fill="#38bdf8" opacity="0.8"/>
+          <circle cx="337" cy="171" r="3" fill="#38bdf8" opacity="0.8"/>
+          <circle cx="423" cy="152" r="3.5" fill="#38bdf8"/>
+          <!-- legend -->
+          <rect x="0" y="218" width="480" height="62" fill="rgba(15,18,30,0.8)"/>
+          <rect x="16"  y="228" width="18" height="10" fill="rgba(239,68,68,0.7)"   rx="2"/>
+          <text x="38"  y="237" fill="#8a96b8" font-size="9" font-family="'Courier New',monospace">Spring surface temp anomaly vs 2000–2020 baseline</text>
+          <line x1="16" y1="250" x2="34" y2="250" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4,2"/>
+          <circle cx="25" cy="250" r="2.5" fill="#38bdf8"/>
+          <text x="38"  y="255" fill="#8a96b8" font-size="9" font-family="'Courier New',monospace">Heat wave days/year · 2020: 8d → 2024: 14d</text>
+          <text x="350" y="255" fill="#424e6e" font-size="8" font-family="'Courier New',monospace">r(BDI↔LST) = −0.78</text>
+        </svg>
+      </div>
+      <div class="ev-body">
+        <span class="ev-chip" data-i18n="ev3.chip">Chapter XI · Thermal &amp; Heat Stress 2022–2024</span>
+        <h3 data-i18n="ev3.h3">+3.59°C Spring Anomaly Confirms BDI↔Heat Correlation</h3>
+        <p data-i18n="ev3.body">ERA5-Land air temperature records and MODIS LST data document a persistent warming trend reaching +3.59°C above the 2000–2020 spring baseline in 2024. Surface temperatures peak at 52.8°C in sealed low-BDI zones. Heat wave days (LST &gt;35°C) increased from 8 to 14 per year over the study period. Crucially, UHI hotspots map directly onto low-BDI zones — the BDI↔LST correlation coefficient is −0.78 — proving that biodiversity loss and thermal risk are two names for the same problem.</p>
+        <div class="ev-stats">
+          <div class="ev-stat">
+            <span class="ev-val" style="color:var(--accent-warm)">+3.59°C</span>
+            <span class="ev-lbl" data-i18n="ev3.s1">Spring anomaly 2024</span>
+          </div>
+          <div class="ev-stat">
+            <span class="ev-val" style="color:#f96464">52.8°C</span>
+            <span class="ev-lbl" data-i18n="ev3.s2">Peak LST recorded</span>
+          </div>
+          <div class="ev-stat">
+            <span class="ev-val" style="color:var(--accent-teal)">−0.78</span>
+            <span class="ev-lbl" data-i18n="ev3.s3">BDI↔LST correlation</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── PRICING ── -->
+<section id="pricing">
+  <div class="container">
+    <p class="section-label" data-i18n="pricing.label">Transparent Pricing</p>
+    <h2 data-i18n-html="pricing.h2">No Hidden Costs,<br>No "Contact Us for Pricing"</h2>
+    <p class="section-desc" data-i18n="pricing.desc">
+      Clear prices filter the right clients and shorten your sales cycle.
+      First 10 pilot clients receive 50% discount in exchange for detailed feedback.
+    </p>
+    <div class="pricing-grid">
+
+      <div class="pricing-card">
+        <div class="price-tier" data-i18n="plan1.tier">Heat Stress Audit</div>
+        <div class="price-val" data-i18n-html="plan1.price"><span class="ps on">€</span><span class="ps">€</span><span class="ps">€</span></div>
+        <p class="price-desc" data-i18n="plan1.desc">BDI + heat stress report for up to 50 km². 48h delivery. TNFD summary included.</p>
+        <ul class="price-features">
+          <li data-i18n="plan1.f1">LST + UHI analysis at 10 m resolution</li>
+          <li data-i18n="plan1.f2">BDI score map with fragmentation index</li>
+          <li data-i18n="plan1.f3">Heat stress risk zones (PDF + GeoTIFF)</li>
+          <li data-i18n="plan1.f4">TNFD LEAP summary — 1 location set</li>
+        </ul>
+        <a href="#contact" class="btn-price" data-i18n="plan1.cta">Get started →</a>
+      </div>
+
+      <div class="pricing-card featured" data-badge="Recommended" data-i18n-data-badge="plan2.badge">
+        <div class="price-tier" data-i18n="plan2.tier">TNFD / CSRD Report</div>
+        <div class="price-val" data-i18n-html="plan2.price"><span class="ps on">€</span><span class="ps on">€</span><span class="ps">€</span></div>
+        <p class="price-desc" data-i18n="plan2.desc">Full LEAP report for banks, insurers and real estate funds. Academically validated. Accepted for regulatory disclosure.</p>
+        <ul class="price-features">
+          <li data-i18n="plan2.f1">Full TNFD LEAP 4-phase analysis</li>
+          <li data-i18n="plan2.f2">BDI baseline + 5-year change detection</li>
+          <li data-i18n="plan2.f3">Heat stress risk for each asset</li>
+          <li data-i18n="plan2.f4">Human-in-the-Loop expert sign-off</li>
+          <li data-i18n="plan2.f5">ESRS E4 and CSRD aligned</li>
+        </ul>
+        <a href="#contact" class="btn-price" data-i18n="plan2.cta">Book a discovery call →</a>
+      </div>
+
+      <div class="pricing-card">
+        <div class="price-tier" data-i18n="plan3.tier">Enterprise SaaS</div>
+        <div class="price-val" data-i18n-html="plan3.price"><span class="ps on">€</span><span class="ps on">€</span><span class="ps on">€</span></div>
+        <p class="price-desc" data-i18n="plan3.desc">Continuous monitoring dashboard for up to 200 km². Live BDI maps, change detection, what-if scenarios. Launching Q3 2026.</p>
+        <ul class="price-features">
+          <li data-i18n="plan3.f1">Live BDI + LST dashboard (Mapbox)</li>
+          <li data-i18n="plan3.f2">Seasonal change detection</li>
+          <li data-i18n="plan3.f3">5 user seats + API access</li>
+          <li data-i18n="plan3.f4">What-if green infrastructure simulator</li>
+          <li data-i18n="plan3.f5">White-label PDF report export</li>
+        </ul>
+        <a href="#contact" class="btn-price" data-i18n="plan3.cta">Join waitlist →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── BDI AGENT DEMO ── -->
+<section id="demo">
+  <div class="container">
+    <div class="contact-centered">
+      <p class="section-label" data-i18n="demo.label">Live Demo</p>
+      <h2 data-i18n="demo.h2">Try Our BDI Intelligence Agent</h2>
+      <p data-i18n="demo.sub">Ask the agent to analyse biodiversity, heat stress or run a TNFD LEAP report for any European city.</p>
+
+      <div class="messenger">
+        <div class="messenger-header">
+          <div class="messenger-avatar">🛰</div>
+          <div>
+            <div class="messenger-name" data-i18n="messenger.name">MOSAIK BDI Agent</div>
+            <div class="messenger-status" data-i18n="messenger.status">● Ready · GEE pipeline active</div>
+          </div>
+        </div>
+
+        <!-- Pre-built scenarios -->
+        <div class="preset-prompts">
+          <button class="preset-btn" data-i18n="preset1">BDI for Kraków 2024</button>
+          <button class="preset-btn" data-i18n="preset2">Heat stress hotspots</button>
+          <button class="preset-btn" data-i18n="preset3">Compare 2020 vs 2024</button>
+          <button class="preset-btn" data-i18n="preset4">Generate TNFD LEAP report</button>
+        </div>
+
+
+        <div class="aoi-panel">
+          <label for="aoiPreset" class="aoi-label" data-i18n="aoi.label">Demo area</label>
+          <select id="aoiPreset" class="aoi-select" aria-label="AOI selector">
+            <option value="krakow-campus" data-i18n="aoi.option.krakowCampus">Kraków campus demo</option>
+            <option value="krakow-center" data-i18n="aoi.option.krakowCenter">Kraków city center</option>
+            <option value="custom" data-i18n="aoi.option.custom">Custom GeoJSON</option>
+          </select>
+          <textarea
+            id="aoiInput"
+            class="aoi-input"
+            rows="5"
+            data-i18n-placeholder="aoi.placeholder"
+            placeholder='Paste GeoJSON Polygon here if you choose "Custom GeoJSON"'
+            style="display:none;"
+          ></textarea>
+        </div>
+
+        <!-- Message log -->
+        <div class="message-log" id="messageLog">
+          <div class="msg bot">
+            <div class="msg-avatar">BDI</div>
+            <div>
+              <div class="msg-bubble" data-i18n="messenger.welcome">Hello! 🛰 I'm MOSAIK's BDI Agent. Ask me to compute biodiversity index, heat stress analysis, TNFD LEAP report or change detection — I'll run the GEE pipeline and return results.</div>
+              <span class="msg-time" data-i18n="messenger.justnow">just now</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Typing -->
+        <div class="typing-indicator" id="typingIndicator">
+          <div class="typing-dots"><span></span><span></span><span></span></div>
+          <span class="typing-label" data-i18n="messenger.typing">Running GEE pipeline…</span>
+        </div>
+
+        <!-- Compose -->
+        <div class="compose">
+          <textarea
+            id="composeInput"
+            data-i18n-placeholder="compose.placeholder"
+            placeholder="Describe a BDI task (e.g. compute heat stress for a logistics park)…"
+            rows="1"
+          ></textarea>
+          <button class="btn-send" id="sendBtn" aria-label="Send">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <line x1="22" y1="2" x2="11" y2="13"/>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── BOOK A CALL ── -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-centered">
+      <p class="section-label" data-i18n="contact.label">Get In Touch</p>
+      <h2 data-i18n="contact.h2">Book a Discovery Call</h2>
+      <p data-i18n="contact.sub">Ready to see MOSAIK applied to your portfolio or city? Let's talk about a custom pilot.</p>
+      <div class="contact-options">
+        <a href="mailto:hello@mosaik.earth" class="contact-option">
+          <span class="contact-opt-icon">✉</span>
+          <div>
+            <div class="contact-opt-title" data-i18n="contact.email.title">Email us directly</div>
+            <div class="contact-opt-sub">hello@mosaik.earth</div>
+          </div>
+        </a>
+        <button class="contact-option" type="button">
+          <span class="contact-opt-icon">📅</span>
+          <div>
+            <div class="contact-opt-title" data-i18n="contact.cal.title">Schedule a 30-min call</div>
+            <div class="contact-opt-sub" data-i18n="contact.cal.sub">Pick a time via Calendly</div>
+          </div>
+        </button>
+      </div>
+      <p class="contact-note" data-i18n="contact.note">First 10 pilot clients receive a 50% discount in exchange for detailed feedback.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── SCIENCE LOGOS ── -->
+<section id="science">
+  <div class="container">
+    <p class="section-label" style="text-align:center;" data-i18n="science.label">Built on validated science · Academic & regulatory affiliations</p>
+    <div class="logos-row">
+      <span class="logo-pill">UR Kraków</span>
+      <span class="logo-pill">AGH University</span>
+      <span class="logo-pill">ESA Copernicus</span>
+      <span class="logo-pill">EEA</span>
+      <span class="logo-pill">TNFD Forum</span>
+      <span class="logo-pill">Google Earth Engine</span>
+      <span class="logo-pill">AWS Activate</span>
+      <span class="logo-pill">Horizon Europe</span>
+    </div>
+  </div>
+</section>
+
+<!-- ── ANNEX 1. MULTI-AGENT ARCHITECTURES OF AGENTIC AI ── -->
+<section id="annex1">
+  <div class="container">
+    <p class="section-label" data-i18n="annex1.label">Agentic AI · Architecture</p>
+    <h2 data-i18n-html="annex1.h2">ANNEX 1. Multi-Agent Architectures<br>of Agentic AI</h2>
+    <p class="section-desc" data-i18n="annex1.desc">For forecasting biodiversity in urban areas: simplified architecture of sequential agent chains for evaluating the effectiveness of fundamental models, hierarchical architecture of Human-in-the-Loop smart specialisation using vector and structured databases, Centralised Shared Tool API architecture for intellectual assessment of biodiversity using Landsat-8, Sentinel-2, MODIS and ERA5-Land satellite datasets, Sequential Agent Chains architecture.</p>
+
+    <div class="arch-diagram">
+      <div class="arch-outer">
+        <div class="arch-supervisor-strip">Supervisor Agent</div>
+        <div class="arch-inner">
+
+          <div class="arch-col-hdrs">
+            <div class="arch-col-hdr arch-hdr-blue">Domain Coordinators</div>
+            <div class="arch-col-hdr arch-hdr-orange">Worker Agents</div>
+            <div class="arch-col-hdr arch-hdr-purple">Knowledge Bases &amp; External Resources</div>
+            <div class="arch-col-hdr arch-hdr-sky">Foundation Model · Global Compliance</div>
+          </div>
+
+          <div class="arch-loop-row">
+            <div class="arch-cell">
+              <span class="arch-loop-tag" data-i18n="annex1.loop1">Regulatory Control Loop</span>
+              <div class="arch-node node-teal">Regulatory Domain Coordinator</div>
+            </div>
+            <div class="arch-cell">
+              <div class="arch-node node-orange">Worker Agent</div>
+              <div class="arch-node node-orange">Worker Agent</div>
+            </div>
+            <div class="arch-cell">
+              <div class="arch-node node-purple">Knowledge Base<div class="arch-node-sub">Titan Text Embeddings v2 · Vector Store</div></div>
+              <div class="arch-node node-purple">Structured Data Source<div class="arch-node-sub">Action Group · Amazon Redshift</div></div>
+            </div>
+            <div class="arch-cell">
+              <div class="arch-node node-blue">Claude 3.5 Sonnet v2</div>
+              <div class="arch-node node-pink">Human-in-the-Loop<div class="arch-node-sub">Expected answer → Connect → Expert → Confirmed Response</div></div>
+            </div>
+          </div>
+
+          <div class="arch-loop-row">
+            <div class="arch-cell">
+              <span class="arch-loop-tag" data-i18n="annex1.loop2">Satellite Control Loop</span>
+              <div class="arch-node node-teal">Domain Coordinator</div>
+            </div>
+            <div class="arch-cell">
+              <div class="arch-node node-orange">Landsat-8 Agent</div>
+              <div class="arch-node node-orange">Sentinel-2 Agent</div>
+              <div class="arch-node node-orange">MODIS Agent</div>
+              <div class="arch-node node-orange">ERA5-Land Agent</div>
+            </div>
+            <div class="arch-cell">
+              <div class="arch-node node-purple">Tool APIs · Google Earth Engine<div class="arch-node-sub">AWS · Satellite Group</div></div>
+              <div class="arch-node node-purple">🛰 Landsat-8 · Sentinel-2 · MODIS · ERA5-Land</div>
+            </div>
+            <div class="arch-cell">
+              <div class="arch-node node-blue">Claude 3.5 Sonnet v2</div>
+            </div>
+          </div>
+
+          <div class="arch-loop-row">
+            <div class="arch-cell">
+              <span class="arch-loop-tag" data-i18n="annex1.loop3">Finance &amp; Risk Control Loop</span>
+              <div class="arch-node node-teal">Domain Coordinator</div>
+            </div>
+            <div class="arch-cell">
+              <div class="arch-node node-orange">Worker Agent</div>
+            </div>
+            <div class="arch-cell">
+              <div class="arch-node node-purple">AWS Lambda Calculations</div>
+              <div class="arch-node node-purple">AWS Lambda Diagram</div>
+            </div>
+            <div class="arch-cell">
+              <div class="arch-node node-blue">Claude 3.5 Sonnet v2</div>
+            </div>
+          </div>
+
+          <div class="arch-loop-row arch-loop-dots-row">
+            <div class="arch-cell">
+              <span class="arch-loop-tag" data-i18n="annex1.loop4">Energy Control Loop</span>
+            </div>
+            <div class="arch-cell"><span class="arch-dots">· · · · ·</span></div>
+            <div class="arch-cell"><span class="arch-dots">· · · · ·</span></div>
+            <div class="arch-cell"><span class="arch-dots">· · · · ·</span></div>
+          </div>
+
+          <div class="arch-loop-row">
+            <div class="arch-cell">
+              <span class="arch-loop-tag" data-i18n="annex1.loop5">Fundamental Model Selection</span>
+            </div>
+            <div class="arch-cell">
+              <div class="arch-node node-orange">Worker Agent</div>
+            </div>
+            <div class="arch-cell">
+              <div class="arch-node arch-node-muted">Expected answer</div>
+            </div>
+            <div class="arch-cell">
+              <div class="arch-model-chips">
+                <span class="arch-model-chip">Claude 3.5</span>
+                <span class="arch-model-chip">Nova Pro 1.0 v1</span>
+                <span class="arch-model-chip">gpt-oss-20t</span>
+                <span class="arch-model-chip">Llama 3.2 3B v1</span>
+                <span class="arch-model-chip">DeepSeek-R1 v1</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── ANNEX 2. COMPLIANCE DISTRIBUTION ── -->
+<section id="annex2">
+  <div class="container">
+    <p class="section-label" data-i18n="annex2.label">Compliance Framework</p>
+    <h2 data-i18n-html="annex2.h2">ANNEX 2. Compliance Distribution</h2>
+    <p class="section-desc" data-i18n="annex2.desc">General view of the multi-agent hierarchical architecture for forecasting biodiversity in urban areas with compliance distribution and possible levels of responsibility, using the example of institutions in Poland.</p>
+
+    <div class="compliance-wrap">
+
+      <div class="compliance-hierarchy">
+        <div class="compliance-level compliance-city" data-i18n="annex2.level.city">City-level compliance</div>
+        <div class="compliance-level compliance-regional" data-i18n="annex2.level.regional">Regional compliance</div>
+        <div class="compliance-level compliance-global" data-i18n="annex2.level.global">Global compliance</div>
+      </div>
+
+      <div class="compliance-cols">
+        <div class="compliance-col col-city">
+          <div class="compliance-col-hdr-cell" data-i18n="annex2.col.city">City-level compliance</div>
+          <div class="compliance-col-entry" data-i18n="annex2.city1">City customer</div>
+        </div>
+        <div class="compliance-col col-regional">
+          <div class="compliance-col-hdr-cell" data-i18n="annex2.col.regional">Regional compliance</div>
+          <div class="compliance-col-entry">Institute of Geophysics, PAN</div>
+          <div class="compliance-col-entry">Institute of Geography and Spatial Organization PAN</div>
+          <div class="compliance-col-entry">AGH University of Kraków</div>
+          <div class="compliance-col-entry">Uniwersytet Rolniczy im. Hugona Kołłątaja</div>
+        </div>
+        <div class="compliance-col col-global">
+          <div class="compliance-col-hdr-cell" data-i18n="annex2.col.global">Global compliance</div>
+          <div class="compliance-col-entry">European Space Agency</div>
+          <div class="compliance-col-entry">European Centre for Medium-Range Weather Forecasts</div>
+          <div class="compliance-col-entry">European Environment Agency</div>
+          <div class="compliance-col-entry">European Organisation for the Exploitation of Meteorological Satellites</div>
+        </div>
+      </div>
+
+      <div class="agent-roles-row">
+        <div class="agent-role-card arc-supervisor">
+          <div class="agent-role-icon-bg" style="background:rgba(232,67,147,0.12);">🤖</div>
+          <div class="agent-role-type" style="color:#f472b6;" data-i18n="annex2.role.supervisor.type">Supervisor Agent</div>
+          <div class="agent-role-desc" data-i18n="annex2.role.supervisor.name">Biodiversity Supervisor Agent</div>
+        </div>
+        <div class="arc-arrow">→</div>
+        <div class="agent-role-card arc-coordinator">
+          <div class="agent-role-icon-bg" style="background:rgba(23,158,114,0.12);">🧠</div>
+          <div class="agent-role-type" style="color:var(--accent-glow);" data-i18n="annex2.role.coord.type">Domain Coordinators</div>
+          <div class="agent-role-desc" data-i18n="annex2.role.coord.name">Domain Coordinators</div>
+        </div>
+        <div class="arc-arrow">→</div>
+        <div class="agent-role-card arc-worker">
+          <div class="agent-role-icon-bg" style="background:rgba(249,115,22,0.12);">⚙️</div>
+          <div class="agent-role-type" style="color:#fb923c;" data-i18n="annex2.role.worker.type">Worker Agents</div>
+          <div class="agent-role-desc" data-i18n="annex2.role.worker.name">Worker Agents</div>
+        </div>
+        <div class="arc-arrow">→</div>
+        <div class="agent-role-card arc-resources">
+          <div class="agent-role-icon-bg" style="background:rgba(100,116,139,0.15);">📚</div>
+          <div class="agent-role-type" style="color:var(--muted);" data-i18n="annex2.role.resources.type">Knowledge Bases &amp; Resources</div>
+          <div class="agent-role-resources-items">
+            <div class="agent-role-res-item">Knowledge Bases</div>
+            <div class="agent-role-res-item">Satellite</div>
+            <div class="agent-role-res-item">Equipment</div>
+            <div class="agent-role-res-item">Machines</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-links">
+      <a href="#features"  data-i18n="footer.link1">Solutions</a>
+      <a href="#pipeline"  data-i18n="footer.link2">Methodology</a>
+      <a href="#case-study" data-i18n="footer.link3">Case Studies</a>
+      <a href="#pricing"   data-i18n="footer.link4">Pricing</a>
+      <a href="#annex1"   data-i18n="footer.link.annex1">Architecture</a>
+      <a href="#annex2"   data-i18n="footer.link.annex2">Compliance</a>
+      <a href="#contact"   data-i18n="footer.link5">Contact</a>
+      <a href="#"          data-i18n="footer.link6">Privacy Policy</a>
+      <a href="https://github.com" target="_blank" data-i18n="footer.link7">GitHub (open pipeline)</a>
+    </div>
+    <div class="footer-copy" data-i18n="footer.copy">© 2026 MOSAIK Earth. All rights reserved.</div>
+    <div class="footer-note" data-i18n="footer.note">Kraków, Poland · EU · hello@mosaik.earth</div>
+  </div>
+</footer>
+
+<script src="i18n.js" defer></script>
+<script src="script.js" defer></script>
+</body>
+</html>
